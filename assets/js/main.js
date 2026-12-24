@@ -554,7 +554,7 @@
           resetForm();
         })
         .catch(function () {
-          showStatus('Sorry, something went wrong and your request was not sent. Please try again, or call us on +91 98765 43210.', 'error');
+          showStatus('Sorry, something went wrong and your request was not sent. Please try again, or call us on +91 12345 67890.', 'error');
         })
         .then(function () {
           submit.disabled = false;

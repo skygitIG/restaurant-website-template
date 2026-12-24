@@ -81,10 +81,12 @@ The demo restaurant is **Haldi & Hearth**, a fictional place. Use your editor's 
 | Search for | Replace with |
 |---|---|
 | `Haldi &amp; Hearth` (in HTML) | your restaurant's name (keep `&amp;` if your name has an "&") |
-| `+91 98765 43210`, `+91&nbsp;98765&nbsp;43210` and `tel:+919876543210` | your phone number |
+| `+91 12345 67890`, `+91&nbsp;12345&nbsp;67890` and `tel:+911234567890` | your phone number |
 | `hello@example.com` | your email |
 | `12 Neem Tree Lane, Civil Lines` and `Jaipur, Rajasthan 302006` | your address |
 | `Civil+Lines+Jaipur+Rajasthan` | your address for the Google Maps links |
+
+The demo phone number `+91 12345 67890` is fake on purpose (Indian mobile numbers start with 6–9), so test calls from the demo never reach a real person. Remember to replace it, and also update the phone number in `assets/js/main.js` (form error message) and the JSON-LD in `index.html`.
 
 Also set `RESTAURANT_NAME` near the top of `assets/js/main.js`. It is used in the WhatsApp message.
 
@@ -163,7 +165,7 @@ Also update the hours in two places that search engines read: the short text in 
 In `assets/js/main.js`, set your number in international format, digits only (country code first, no `+` or spaces):
 
 ```js
-var WHATSAPP_NUMBER = '919876543210'; // 91 = India, then your 10-digit number
+var WHATSAPP_NUMBER = '911234567890'; // 91 = India, then your 10-digit number
 ```
 
 The **Book on WhatsApp** button on `reservation.html` then opens a chat with you, pre-filled with the guest's name, date, time, number of guests and notes. While the number is still the placeholder `91XXXXXXXXXX`, the button opens WhatsApp without a number so you can test the message.
