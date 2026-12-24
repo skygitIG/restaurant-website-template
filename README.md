@@ -27,6 +27,12 @@ A 4-page restaurant site with a menu, a booking form and a photo gallery. Change
 - **Easy theming**: every colour, font, radius and spacing value is a CSS variable at the top of one file
 - **No frameworks, no npm, no build step.** Open `index.html` and it works.
 
+## More screenshots
+
+| Home on a phone | Menu page |
+|---|---|
+| <img src="screenshot-mobile.png" alt="Home page on a phone, with the sticky Call and Book bar" width="300"> | <img src="screenshot-menu.png" alt="Menu page with category filters and veg / non-veg markers" width="520"> |
+
 ## Pages included
 
 | Page | File | What's on it |
