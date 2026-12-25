@@ -1503,6 +1503,7 @@ body { padding-bottom: calc(var(--mobile-bar-height) + env(safe-area-inset-botto
     scroll-padding-inline: 1.25rem;
     scrollbar-width: none;
     overscroll-behavior-x: contain;
+    contain: paint; /* keeps the off-screen cards from widening the page on phones */
   }
   .dish-grid::-webkit-scrollbar,
   .review-grid::-webkit-scrollbar { display: none; }
