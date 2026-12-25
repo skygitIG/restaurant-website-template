@@ -19,7 +19,7 @@
     <circle cx="0" cy="-16" r="11" fill="#fbf6ee"/>
   </g>
   <g font-family="Georgia, serif" fill="#5f4b3b">
-    <text x="430" y="170" font-size="22" font-weight="700" fill="#2a1d14">Haldi &amp; Hearth</text>
+    <text x="400" y="292" font-size="22" font-weight="700" fill="#2a1d14" text-anchor="middle">Haldi &amp; Hearth</text>
     <text x="40" y="190" font-size="15" font-style="italic">Neem Tree Lane</text>
     <text x="410" y="60" font-size="15" font-style="italic" transform="rotate(-86 410 60)">Civil Lines Road</text>
     <text x="70" y="370" font-size="15" font-style="italic">City Garden</text>

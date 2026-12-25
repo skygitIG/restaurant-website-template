@@ -38,8 +38,8 @@
   <!-- Fonts: Fraunces (headings) + DM Sans (body). Loaded without blocking the page. -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&amp;display=optional" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&amp;display=optional"></noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&amp;display=optional" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&amp;display=optional"></noscript>
 
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -80,11 +80,14 @@
 
   <main id="main">
     <section class="page-hero" aria-labelledby="page-title">
-      <div class="container">
-        <p class="eyebrow">Lunch &amp; dinner menu</p>
-        <h1 id="page-title">Our menu</h1>
-        <p class="lead">Seasonal North Indian and Rajasthani cooking. Everything is made in our kitchen, from the paneer to the spice blends.</p>
-        <p class="print-only print-head">Haldi &amp; Hearth · 12 Neem Tree Lane, Civil Lines, Jaipur · +91 12345 67890</p>
+      <div class="container page-hero-grid">
+        <div class="page-hero-copy">
+          <p class="eyebrow">Lunch &amp; dinner menu</p>
+          <h1 id="page-title">Our menu</h1>
+          <p class="lead">Seasonal North Indian and Rajasthani cooking. Everything is made in our kitchen, from the paneer to the spice blends.</p>
+          <p class="print-only print-head">Haldi &amp; Hearth · 12 Neem Tree Lane, Civil Lines, Jaipur · +91 12345 67890</p>
+        </div>
+        <img class="page-hero-img" src="assets/img/dish-butter-chicken-1200.webp" srcset="assets/img/dish-butter-chicken-800.webp 800w, assets/img/dish-butter-chicken-1200.webp 1200w" sizes="(min-width: 900px) 40vw, 100vw" width="1200" height="900" alt="Butter chicken in a copper bowl, garnished with cream and coriander">
       </div>
     </section>
 

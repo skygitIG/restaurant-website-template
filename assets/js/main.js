@@ -225,6 +225,17 @@
     });
   });
 
+  // Today's hours, e.g. in the card on the home page hero
+  document.querySelectorAll('[data-today-hours]').forEach(function (el) {
+    var slots = OPENING_HOURS[new Date().getDay()] || [];
+    el.textContent = slots.length
+      ? slots.map(function (s) {
+          var start = toMinutes(s[0]);
+          return (start < 17 * 60 ? 'Lunch ' : 'Dinner ') + formatTime(start) + ' – ' + formatTime(toMinutes(s[1]));
+        }).join('\n')
+      : 'Closed today';
+  });
+
   // Full table, one row per day, with today highlighted
   document.querySelectorAll('[data-hours-table]').forEach(function (tbody) {
     var todayIndex = new Date().getDay();

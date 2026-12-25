@@ -38,10 +38,10 @@
   <!-- Fonts: Fraunces (headings) + DM Sans (body). Loaded without blocking the page. -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&amp;display=optional" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&amp;display=optional"></noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&amp;display=optional" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&amp;display=optional"></noscript>
 
-  <link rel="preload" as="image" href="assets/img/hero-thali-1600.webp" imagesrcset="assets/img/hero-thali-800.webp 800w, assets/img/hero-thali-1600.webp 1600w" imagesizes="(min-width: 900px) 50vw, 100vw" type="image/webp">
+  <link rel="preload" as="image" href="assets/img/hero-thali-1600.webp" imagesrcset="assets/img/hero-thali-800.webp 800w, assets/img/hero-thali-1600.webp 1600w" imagesizes="100vw" type="image/webp">
   <link rel="stylesheet" href="assets/css/style.css">
 
   <!--
@@ -121,188 +121,166 @@
   <main id="main">
     <!-- ============ HERO ============ -->
     <section class="hero" aria-labelledby="hero-title">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">North Indian kitchen · Jaipur</p>
-          <h1 id="hero-title">Haldi &amp; Hearth: food cooked <em>slowly</em>, served warmly.</h1>
-          <p class="lead">Dal that simmers overnight, breads straight from the clay tandoor and recipes from our grandmothers' kitchens, served in a quiet courtyard in the old city.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="menu.html">View menu</a>
-            <a class="btn btn-outline" href="reservation.html">Book a table</a>
+      <div class="hero-panel">
+        <img class="hero-bg" src="assets/img/hero-thali-1600.webp"
+             srcset="assets/img/hero-thali-800.webp 800w, assets/img/hero-thali-1600.webp 1600w"
+             sizes="100vw" width="1600" height="1067" fetchpriority="high"
+             alt="A steel thali with small bowls of curry, dal, raita and papad around a rice pancake">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow eyebrow--glass">North Indian kitchen · Jaipur</p>
+            <h1 id="hero-title">Haldi &amp; Hearth: food cooked <em>slowly</em>, served warmly.</h1>
+            <p class="lead">Dal that simmers overnight, breads straight from the clay tandoor and recipes from our grandmothers' kitchens, served in a quiet courtyard in the old city.</p>
+            <div class="btn-row">
+              <a class="btn btn-primary" href="menu.html">View menu <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="btn btn-glass" href="reservation.html">Book a table</a>
+            </div>
           </div>
-          <div class="hero-meta">
-            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Civil Lines, Jaipur</span>
-            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Lunch &amp; dinner, Tue – Sun</span>
-          </div>
-        </div>
 
-        <div class="hero-media">
-          <img src="assets/img/hero-thali-1600.webp"
-               srcset="assets/img/hero-thali-800.webp 800w, assets/img/hero-thali-1600.webp 1600w"
-               sizes="(min-width: 900px) 50vw, 100vw"
-               width="1600" height="1067" fetchpriority="high"
-               alt="A steel thali with small bowls of curry, dal, raita and papad around a rice pancake">
-          <p class="hero-note">
-            <span class="diet diet--veg" aria-hidden="true"></span>
-            <span><strong>60% of our menu is vegetarian</strong>Jain options on request</span>
-          </p>
+          <!-- Today's status and hours are filled in by main.js from OPENING_HOURS -->
+          <aside class="hero-card" aria-label="Opening times today">
+            <p class="status-badge" data-open-status>Opening hours</p>
+            <p class="hero-card-label">Today</p>
+            <p class="hero-card-hours" data-today-hours>Lunch 12:00 pm – 3:30 pm
+Dinner 7:00 pm – 11:00 pm</p>
+            <p class="hero-card-meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>12 Neem Tree Lane, Civil Lines</p>
+            <a class="btn btn-primary btn-sm" href="reservation.html">Book a table</a>
+          </aside>
         </div>
       </div>
     </section>
 
+    <!-- Moving strip of dish names: decorative only, so hidden from screen readers -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Dal makhani</span><span>Tandoor breads</span><span>Ker sangri</span><span>Laal maas</span><span>Paneer tikka</span><span>Masala chai</span><span>Kesar kulfi</span>
+        <span>Dal makhani</span><span>Tandoor breads</span><span>Ker sangri</span><span>Laal maas</span><span>Paneer tikka</span><span>Masala chai</span><span>Kesar kulfi</span>
+      </div>
+    </div>
+
     <!-- ============ STORY TEASER ============ -->
-    <section class="section section--sand" aria-labelledby="story-title">
-      <div class="container split">
-        <div class="split-media reveal">
-          <img src="assets/img/story-spread-1000.webp"
+    <section class="section" aria-labelledby="story-title">
+      <div class="container story-grid">
+        <div class="story-media reveal">
+          <img class="story-img-main" src="assets/img/story-spread-1000.webp"
                srcset="assets/img/story-spread-640.webp 640w, assets/img/story-spread-1000.webp 1000w"
-               sizes="(min-width: 900px) 40vw, 100vw"
+               sizes="(min-width: 900px) 40vw, 85vw"
                width="1000" height="1250" loading="lazy"
                alt="Biryani, curry, raita and whole spices laid out on a white wooden table">
+          <img class="story-img-small" src="assets/img/about-dining-room-640.webp"
+               width="640" height="800" loading="lazy"
+               alt="Our sunlit dining room with wooden tables">
         </div>
         <div class="reveal">
           <p class="eyebrow">Our story</p>
           <h2 id="story-title">A family kitchen that grew a few more tables</h2>
-          <p>Haldi &amp; Hearth began in 2014 as eight tables around a neem tree. Chef Meera Joshi cooked the food she grew up with, and her neighbours kept coming back for the dal makhani.</p>
+          <p class="lead">Haldi &amp; Hearth began in 2014 as eight tables around a neem tree. Chef Meera Joshi cooked the food she grew up with, and her neighbours kept coming back for the dal makhani.</p>
           <p>Ten years on, the tree is still here, the tandoor is still fired with wood, and every spice blend is still roasted and ground in our own kitchen each morning.</p>
-          <p class="signature-line">“Haldi” means turmeric. The hearth is where everything begins.</p>
+          <dl class="stats">
+            <div><dt>Years of cooking</dt><dd>10+</dd></div>
+            <div><dt>Partner farms</dt><dd>14</dd></div>
+            <div><dt>Seats, indoors &amp; out</dt><dd>70</dd></div>
+          </dl>
           <a class="link-arrow" href="about.html">Read our story</a>
         </div>
       </div>
     </section>
 
     <!-- ============ SIGNATURE DISHES ============ -->
-    <section class="section" aria-labelledby="dishes-title">
+    <section class="section section--sand" aria-labelledby="dishes-title">
       <div class="container">
-        <div class="section-head section-head--center reveal">
-          <p class="eyebrow">Signature dishes</p>
-          <h2 id="dishes-title">What our regulars order</h2>
-          <p>Six plates that have been on the menu since the day we opened, and are not going anywhere.</p>
+        <div class="section-top reveal">
+          <div>
+            <p class="eyebrow">Signature dishes</p>
+            <h2 id="dishes-title">What our regulars order</h2>
+          </div>
+          <p class="section-top-aside">Six plates that have been on the menu since the day we opened, and are not going anywhere.<br><a class="link-arrow" href="menu.html">See the full menu</a></p>
         </div>
 
         <div class="dish-grid">
           <article class="dish-card reveal">
-            <img src="assets/img/dish-dal-makhani-800.webp" srcset="assets/img/dish-dal-makhani-800.webp 800w, assets/img/dish-dal-makhani-1200.webp 1200w" sizes="(min-width: 1180px) 380px, (min-width: 700px) 50vw, 100vw" width="800" height="600" loading="lazy" alt="Dal makhani with a swirl of cream in a black iron pot">
-            <div class="dish-body">
-              <div class="dish-title">
-                <h3><span class="diet diet--veg"><span class="sr-only">Vegetarian</span></span>Dal makhani</h3>
-                <p class="price">₹340</p>
-              </div>
-              <p>Black lentils simmered overnight on the tandoor embers, finished with butter and cream.</p>
+            <div class="dish-media"><img src="assets/img/dish-dal-makhani-800.webp" srcset="assets/img/dish-dal-makhani-800.webp 800w, assets/img/dish-dal-makhani-1200.webp 1200w" sizes="(min-width: 1240px) 400px, (min-width: 700px) 50vw, 100vw" width="800" height="600" loading="lazy" alt="Dal makhani with a swirl of cream in a black iron pot"></div>
+            <div class="dish-title">
+              <h3><span class="diet diet--veg"><span class="sr-only">Vegetarian</span></span>Dal makhani</h3>
+              <p class="price">₹340</p>
             </div>
+            <p>Black lentils simmered overnight on the tandoor embers, finished with butter and cream.</p>
           </article>
 
           <article class="dish-card reveal">
-            <img src="assets/img/dish-paneer-tikka-800.webp" srcset="assets/img/dish-paneer-tikka-800.webp 800w, assets/img/dish-paneer-tikka-1200.webp 1200w" sizes="(min-width: 1180px) 380px, (min-width: 700px) 50vw, 100vw" width="800" height="600" loading="lazy" alt="Grilled paneer tikka with green peppers and raw onion rings on a floral plate">
-            <div class="dish-body">
-              <div class="dish-title">
-                <h3><span class="diet diet--veg"><span class="sr-only">Vegetarian</span></span>Paneer tikka</h3>
-                <p class="price">₹320</p>
-              </div>
-              <p>Cottage cheese marinated in hung curd and kashmiri chilli, charred in the clay oven.</p>
+            <div class="dish-media"><img src="assets/img/dish-paneer-tikka-800.webp" srcset="assets/img/dish-paneer-tikka-800.webp 800w, assets/img/dish-paneer-tikka-1200.webp 1200w" sizes="(min-width: 1240px) 400px, (min-width: 700px) 50vw, 100vw" width="800" height="600" loading="lazy" alt="Grilled paneer tikka with green peppers and raw onion rings on a floral plate"></div>
+            <div class="dish-title">
+              <h3><span class="diet diet--veg"><span class="sr-only">Vegetarian</span></span>Paneer tikka</h3>
+              <p class="price">₹320</p>
             </div>
+            <p>Cottage cheese marinated in hung curd and kashmiri chilli, charred in the clay oven.</p>
           </article>
 
           <article class="dish-card reveal">
-            <img src="assets/img/dish-chicken-biryani-800.webp" srcset="assets/img/dish-chicken-biryani-800.webp 800w, assets/img/dish-chicken-biryani-1200.webp 1200w" sizes="(min-width: 1180px) 380px, (min-width: 700px) 50vw, 100vw" width="800" height="600" loading="lazy" alt="A bowl of chicken biryani topped with a glazed chicken leg, with salad on the side">
-            <div class="dish-body">
-              <div class="dish-title">
-                <h3><span class="diet diet--nonveg"><span class="sr-only">Non-vegetarian</span></span>Chicken dum biryani</h3>
-                <p class="price">₹480</p>
-              </div>
-              <p>Aged basmati and spiced chicken, sealed with dough and slow-cooked in its own steam.</p>
+            <div class="dish-media"><img src="assets/img/dish-chicken-biryani-800.webp" srcset="assets/img/dish-chicken-biryani-800.webp 800w, assets/img/dish-chicken-biryani-1200.webp 1200w" sizes="(min-width: 1240px) 400px, (min-width: 700px) 50vw, 100vw" width="800" height="600" loading="lazy" alt="A bowl of chicken biryani topped with a glazed chicken leg, with salad on the side"></div>
+            <div class="dish-title">
+              <h3><span class="diet diet--nonveg"><span class="sr-only">Non-vegetarian</span></span>Chicken dum biryani</h3>
+              <p class="price">₹480</p>
             </div>
+            <p>Aged basmati and spiced chicken, sealed with dough and slow-cooked in its own steam.</p>
           </article>
 
           <article class="dish-card reveal">
-            <img src="assets/img/dish-samosa-800.webp" srcset="assets/img/dish-samosa-800.webp 800w, assets/img/dish-samosa-1200.webp 1200w" sizes="(min-width: 1180px) 380px, (min-width: 700px) 50vw, 100vw" width="800" height="600" loading="lazy" alt="Three golden samosas on a wooden board with a green chilli and pomegranate seeds">
-            <div class="dish-body">
-              <div class="dish-title">
-                <h3><span class="diet diet--veg"><span class="sr-only">Vegetarian</span></span>Courtyard samosa</h3>
-                <p class="price">₹180</p>
-              </div>
-              <p>Flaky pastry filled with spiced potato and peas, served with mint and tamarind chutney.</p>
+            <div class="dish-media"><img src="assets/img/dish-samosa-800.webp" srcset="assets/img/dish-samosa-800.webp 800w, assets/img/dish-samosa-1200.webp 1200w" sizes="(min-width: 1240px) 400px, (min-width: 700px) 50vw, 100vw" width="800" height="600" loading="lazy" alt="Three golden samosas on a wooden board with a green chilli and pomegranate seeds"></div>
+            <div class="dish-title">
+              <h3><span class="diet diet--veg"><span class="sr-only">Vegetarian</span></span>Courtyard samosa</h3>
+              <p class="price">₹180</p>
             </div>
+            <p>Flaky pastry filled with spiced potato and peas, served with mint and tamarind chutney.</p>
           </article>
 
           <article class="dish-card reveal">
-            <img src="assets/img/dish-butter-chicken-800.webp" srcset="assets/img/dish-butter-chicken-800.webp 800w, assets/img/dish-butter-chicken-1200.webp 1200w" sizes="(min-width: 1180px) 380px, (min-width: 700px) 50vw, 100vw" width="800" height="600" loading="lazy" alt="Butter chicken in a copper bowl, garnished with cream and coriander">
-            <div class="dish-body">
-              <div class="dish-title">
-                <h3><span class="diet diet--nonveg"><span class="sr-only">Non-vegetarian</span></span>Butter chicken</h3>
-                <p class="price">₹460</p>
-              </div>
-              <p>Tandoori chicken in a silky tomato and fenugreek gravy. Mild, rich and very hard to share.</p>
+            <div class="dish-media"><img src="assets/img/dish-butter-chicken-800.webp" srcset="assets/img/dish-butter-chicken-800.webp 800w, assets/img/dish-butter-chicken-1200.webp 1200w" sizes="(min-width: 1240px) 400px, (min-width: 700px) 50vw, 100vw" width="800" height="600" loading="lazy" alt="Butter chicken in a copper bowl, garnished with cream and coriander"></div>
+            <div class="dish-title">
+              <h3><span class="diet diet--nonveg"><span class="sr-only">Non-vegetarian</span></span>Butter chicken</h3>
+              <p class="price">₹460</p>
             </div>
+            <p>Tandoori chicken in a silky tomato and fenugreek gravy. Mild, rich and very hard to share.</p>
           </article>
 
           <article class="dish-card reveal">
-            <img src="assets/img/dish-garlic-naan-800.webp" srcset="assets/img/dish-garlic-naan-800.webp 800w, assets/img/dish-garlic-naan-1200.webp 1200w" sizes="(min-width: 1180px) 380px, (min-width: 700px) 50vw, 100vw" width="800" height="600" loading="lazy" alt="Garlic naan topped with fresh coriander in a woven basket">
-            <div class="dish-body">
-              <div class="dish-title">
-                <h3><span class="diet diet--veg"><span class="sr-only">Vegetarian</span></span>Garlic naan</h3>
-                <p class="price">₹90</p>
-              </div>
-              <p>Hand-stretched and slapped onto the tandoor wall, brushed with garlic butter and coriander.</p>
+            <div class="dish-media"><img src="assets/img/dish-garlic-naan-800.webp" srcset="assets/img/dish-garlic-naan-800.webp 800w, assets/img/dish-garlic-naan-1200.webp 1200w" sizes="(min-width: 1240px) 400px, (min-width: 700px) 50vw, 100vw" width="800" height="600" loading="lazy" alt="Garlic naan topped with fresh coriander in a woven basket"></div>
+            <div class="dish-title">
+              <h3><span class="diet diet--veg"><span class="sr-only">Vegetarian</span></span>Garlic naan</h3>
+              <p class="price">₹90</p>
             </div>
+            <p>Hand-stretched and slapped onto the tandoor wall, brushed with garlic butter and coriander.</p>
           </article>
         </div>
-
-        <p class="center-cta reveal"><a class="btn btn-outline" href="menu.html">See the full menu</a></p>
       </div>
     </section>
 
     <!-- ============ WHY PEOPLE LOVE US ============ -->
-    <section class="section section--sand" aria-labelledby="why-title">
+    <section class="section section--deep" aria-labelledby="why-title">
       <div class="container">
-        <div class="section-head section-head--center reveal">
-          <p class="eyebrow">Why people love us</p>
-          <h2 id="why-title">Small things, done properly</h2>
+        <div class="section-top reveal">
+          <div>
+            <p class="eyebrow eyebrow--light">Why people love us</p>
+            <h2 id="why-title">Small things, done <em>properly</em></h2>
+          </div>
         </div>
-        <ul class="why-grid">
-          <li class="why-item reveal">
-            <span class="icon-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3c3 3.6 5 6.2 5 9.4A5 5 0 0 1 7 12.4c0-1.9.9-3.4 2.2-4.7.2 1.7.8 2.7 1.8 3.1-.2-2.6.2-5.2 1-7.8z"/><path d="M5 21h14"/></svg></span>
+        <ol class="why-list">
+          <li class="reveal">
+            <span class="why-num" aria-hidden="true">01</span>
             <h3>Wood-fired tandoor</h3>
             <p>Our clay oven is lit at 10 every morning. Breads and kebabs get the smoky char you cannot fake with gas.</p>
           </li>
-          <li class="why-item reveal">
-            <span class="icon-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19l7-7"/></svg></span>
+          <li class="reveal">
+            <span class="why-num" aria-hidden="true">02</span>
             <h3>Grown nearby</h3>
             <p>Vegetables, paneer and millets come from farms within 60 km of Jaipur, and the menu changes with the seasons.</p>
           </li>
-          <li class="why-item reveal">
-            <span class="icon-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 0 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1z"/></svg></span>
+          <li class="reveal">
+            <span class="why-num" aria-hidden="true">03</span>
             <h3>Made for every diet</h3>
             <p>Clear veg and non-veg markings, Jain versions of most dishes and a team who will happily talk you through allergies.</p>
           </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ HOURS + LOCATION STRIP ============ -->
-    <section class="info-strip section--tight" aria-labelledby="visit-title">
-      <div class="container info-grid">
-        <div class="info-block">
-          <h2 id="visit-title">Visit us</h2>
-          <p>12 Neem Tree Lane, Civil Lines<br>Jaipur, Rajasthan 302006</p>
-          <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=Civil+Lines+Jaipur+Rajasthan" target="_blank" rel="noopener">Get directions<span class="sr-only"> (opens Google Maps in a new tab)</span></a>
-        </div>
-        <div class="info-block">
-          <h2>Opening hours</h2>
-          <p class="status-badge" data-open-status>Opening hours</p>
-          <!-- These rows are re-drawn from OPENING_HOURS in assets/js/main.js -->
-          <ul class="hours-list" data-hours-list>
-            <li><span>Mon</span><span>Closed</span></li>
-            <li><span>Tue – Thu</span><span>12:00 pm – 3:30 pm<br>7:00 pm – 11:00 pm</span></li>
-            <li><span>Fri – Sat</span><span>12:00 pm – 3:30 pm<br>7:00 pm – 11:30 pm</span></li>
-            <li><span>Sun</span><span>12:00 pm – 4:00 pm<br>7:00 pm – 11:00 pm</span></li>
-          </ul>
-        </div>
-        <div class="info-block">
-          <h2>Call or message</h2>
-          <p><a href="tel:+911234567890">+91&nbsp;12345&nbsp;67890</a><br><a href="mailto:hello@example.com">hello@example.com</a></p>
-          <a class="btn btn-ghost-light btn-sm" href="reservation.html">Book a table</a>
-        </div>
+        </ol>
       </div>
     </section>
 
@@ -310,39 +288,80 @@
     <!-- Placeholder reviews: replace with real customer reviews -->
     <section class="section" aria-labelledby="reviews-title">
       <div class="container">
-        <div class="section-head section-head--center reveal">
-          <p class="eyebrow">Guest notes</p>
-          <h2 id="reviews-title">Kind words from our tables</h2>
+        <div class="section-top reveal">
+          <div>
+            <p class="eyebrow">Guest notes</p>
+            <h2 id="reviews-title">Kind words from our tables</h2>
+          </div>
         </div>
         <div class="review-grid">
           <figure class="review-card reveal">
             <p class="stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">Rated 5 out of 5</span></p>
-            <blockquote><p>“The dal makhani tastes like it has been cooking all day, because it has. We came for a quick lunch and stayed until chai.”</p></blockquote>
+            <blockquote><p>The dal makhani tastes like it has been cooking all day, because it has. We came for a quick lunch and stayed until chai.</p></blockquote>
             <figcaption><span class="avatar" aria-hidden="true">NR</span><span><strong>Neha R.</strong>Lunch with colleagues</span></figcaption>
           </figure>
           <figure class="review-card reveal">
             <p class="stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">Rated 5 out of 5</span></p>
-            <blockquote><p>“My mother is Jain and the staff adjusted three dishes for her without any fuss. The courtyard at night is lovely.”</p></blockquote>
+            <blockquote><p>My mother is Jain and the staff adjusted three dishes for her without any fuss. The courtyard at night is lovely.</p></blockquote>
             <figcaption><span class="avatar avatar--green" aria-hidden="true">AM</span><span><strong>Arjun M.</strong>Family dinner</span></figcaption>
           </figure>
           <figure class="review-card reveal">
             <p class="stars"><span aria-hidden="true">★★★★☆</span><span class="sr-only">Rated 4 out of 5</span></p>
-            <blockquote><p>“Booked on WhatsApp in two minutes for a birthday. The garlic naan alone is worth the drive across town.”</p></blockquote>
+            <blockquote><p>Booked on WhatsApp in two minutes for a birthday. The garlic naan alone is worth the drive across town.</p></blockquote>
             <figcaption><span class="avatar avatar--saffron" aria-hidden="true">FK</span><span><strong>Farah K.</strong>Birthday celebration</span></figcaption>
           </figure>
         </div>
       </div>
     </section>
 
+    <!-- ============ VISIT: HOURS + LOCATION ============ -->
+    <section class="section section--sand" aria-labelledby="visit-title">
+      <div class="container">
+        <div class="visit-panel reveal">
+          <div class="visit-info">
+            <p class="eyebrow">Visit us</p>
+            <h2 id="visit-title">Find us in Civil Lines</h2>
+            <p class="visit-address">12 Neem Tree Lane, Civil Lines<br>Jaipur, Rajasthan 302006</p>
+            <p class="visit-links">
+              <a href="tel:+911234567890">+91&nbsp;12345&nbsp;67890</a>
+              <a href="mailto:hello@example.com">hello@example.com</a>
+            </p>
+
+            <div class="visit-hours-head">
+              <h3>Opening hours</h3>
+              <p class="status-badge" data-open-status>Opening hours</p>
+            </div>
+            <!-- These rows are re-drawn from OPENING_HOURS in assets/js/main.js -->
+            <ul class="hours-list" data-hours-list>
+              <li><span>Mon</span><span>Closed</span></li>
+              <li><span>Tue – Thu</span><span>12:00 pm – 3:30 pm<br>7:00 pm – 11:00 pm</span></li>
+              <li><span>Fri – Sat</span><span>12:00 pm – 3:30 pm<br>7:00 pm – 11:30 pm</span></li>
+              <li><span>Sun</span><span>12:00 pm – 4:00 pm<br>7:00 pm – 11:00 pm</span></li>
+            </ul>
+            <a class="btn btn-primary" href="reservation.html">Book a table</a>
+          </div>
+
+          <!-- Map placeholder: a static image linking to Google Maps (no iframe on load). Update the query to your address. -->
+          <a class="visit-map" href="https://www.google.com/maps/search/?api=1&amp;query=Civil+Lines+Jaipur+Rajasthan" target="_blank" rel="noopener">
+            <img src="assets/img/map-placeholder.svg" width="800" height="450" loading="lazy" alt="Illustrated map of the streets around the restaurant">
+            <span>Get directions<span class="sr-only"> (opens Google Maps in a new tab)</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ CALL TO ACTION ============ -->
-    <section class="cta-band" aria-labelledby="cta-title">
-      <img src="assets/img/cta-dal-and-naan-1600.webp" srcset="assets/img/cta-dal-and-naan-800.webp 800w, assets/img/cta-dal-and-naan-1600.webp 1600w" sizes="100vw" width="1600" height="700" loading="lazy" alt="">
-      <div class="container reveal">
-        <h2 id="cta-title">Save yourself a seat by the tandoor</h2>
-        <p>Weekend dinners fill up fast. Book online in under a minute, or send us a message on WhatsApp.</p>
-        <div class="btn-row">
-          <a class="btn btn-light" href="reservation.html">Book a table</a>
-          <a class="btn btn-ghost-light" href="tel:+911234567890">Call&nbsp;+91&nbsp;12345&nbsp;67890</a>
+    <section class="cta-wrap" aria-labelledby="cta-title">
+      <div class="cta-band">
+        <img src="assets/img/cta-dal-and-naan-1600.webp" srcset="assets/img/cta-dal-and-naan-800.webp 800w, assets/img/cta-dal-and-naan-1600.webp 1600w" sizes="100vw" width="1600" height="700" loading="lazy" alt="">
+        <div class="container reveal">
+          <p class="eyebrow eyebrow--glass">Tables fill up on weekends</p>
+          <h2 id="cta-title">Save yourself a seat by the <em>tandoor</em></h2>
+          <p>Book online in under a minute, or send us a message on WhatsApp.</p>
+          <div class="btn-row">
+            <a class="btn btn-light" href="reservation.html">Book a table</a>
+            <a class="btn btn-glass" href="tel:+911234567890">Call&nbsp;+91&nbsp;12345&nbsp;67890</a>
+          </div>
         </div>
       </div>
     </section>
