@@ -876,6 +876,10 @@ a:hover { color: var(--accent-hover); }
 .cta-band h2 em, .section--deep h2 em { color: #f4c06a; }
 .cta-band p { max-width: 36rem; margin-inline: auto; color: rgba(255, 255, 255, 0.85); font-size: 1.125rem; }
 .cta-band .btn-row { justify-content: center; margin-top: var(--space-6); }
+/* Keep pill labels the same size even inside blocks that style every <p> */
+.section-head p.eyebrow, .cta-band p.eyebrow { font-size: 0.8125rem; color: var(--accent-hover); }
+.section-head p.eyebrow--light { color: var(--on-deep); }
+.section-head p.eyebrow--glass, .cta-band p.eyebrow { color: #fff; }
 
 /* ==========================================================================
    7. PAGE HERO (inner pages) — a soft rounded panel
@@ -1449,4 +1453,99 @@ body { padding-bottom: calc(var(--mobile-bar-height) + env(safe-area-inset-botto
   .hero-panel .container,
   .page-hero .container,
   .cta-band .container { width: min(100% - 7rem, var(--container) - 4rem); }
+}
+
+/* ==========================================================================
+   15. PHONE REFINEMENTS (under 768px; desktop is not affected)
+   ========================================================================== */
+@media screen and (max-width: 767px) {
+  /* Smaller pill labels so long ones stay on one line */
+  .eyebrow, .section-head p.eyebrow, .cta-band p.eyebrow { font-size: 0.7rem; letter-spacing: 0.06em; padding: 0.3rem 0.75rem; }
+
+  /* Hero: shorter, buttons side by side, compact "today" card */
+  .hero-panel { min-height: 0; border-radius: var(--radius); }
+  .hero-inner { gap: var(--space-5); padding-block: 7rem var(--space-4); }
+  .hero h1 { font-size: clamp(2.35rem, 11vw, 2.75rem); margin-bottom: var(--space-4); }
+  .hero .lead { font-size: 1rem; line-height: 1.6; }
+  .hero .btn-row { flex-wrap: nowrap; gap: var(--space-2); margin-top: var(--space-5); }
+  .hero .btn-row .btn { flex: 1; padding-inline: 0.75rem; min-height: 50px; white-space: nowrap; }
+  .hero .btn-row .icon-arrow { display: none; }
+  .hero-card {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: var(--space-2) var(--space-3);
+    padding: var(--space-4);
+    border-radius: var(--radius-sm);
+  }
+  .hero-card .status-badge { grid-column: 1 / -1; justify-self: start; }
+  .hero-card-label { margin: 0; grid-column: 1 / -1; font-size: 0.7rem; }
+  .hero-card-hours { margin: 0; grid-column: 1 / -1; font-size: 1.05rem; }
+  .hero-card-meta, .hero-card .btn { display: none; }
+  .ticker { padding-block: var(--space-4); }
+  .ticker-track span { font-size: 1.35rem; }
+
+  /* Story: squarer photo so the text comes sooner */
+  .story-img-main { aspect-ratio: 1 / 1; }
+  .split-media img { aspect-ratio: 4 / 3; }
+  .stats dd { font-size: 1.85rem; }
+
+  /* Dishes and reviews: swipe sideways instead of one long column */
+  .dish-grid,
+  .review-grid {
+    display: flex;
+    gap: var(--space-4);
+    margin-inline: -1.25rem;
+    padding: 0 1.25rem var(--space-3);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 1.25rem;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+  }
+  .dish-grid::-webkit-scrollbar,
+  .review-grid::-webkit-scrollbar { display: none; }
+  .dish-card { flex: 0 0 78%; scroll-snap-align: start; }
+  .review-card { flex: 0 0 86%; scroll-snap-align: start; padding: var(--space-5); }
+  .review-card blockquote { font-size: 1.1rem; }
+  .dish-card img { aspect-ratio: 4 / 3; }
+  .dish-title h3 { font-size: 1.2rem; }
+
+  /* Why: number beside the text, not above it */
+  .why-list { gap: 0; }
+  .why-list li {
+    display: grid;
+    grid-template-columns: 3.25rem 1fr;
+    column-gap: var(--space-3);
+    padding-block: var(--space-5);
+  }
+  .why-num { grid-row: span 2; margin: 0; font-size: 2.25rem; }
+  .why-list h3 { font-size: 1.3rem; }
+
+  /* Visit + CTA */
+  .visit-map { min-height: 240px; }
+  .cta-band { padding-block: 3.5rem; border-radius: var(--radius); }
+  .cta-band .btn-row { flex-direction: column; align-items: stretch; max-width: 20rem; margin-inline: auto; }
+
+  /* Inner page headers: show the photo under the text */
+  .page-hero { padding-block: 2.5rem 1.25rem; border-radius: var(--radius); }
+  .page-hero h1 { font-size: clamp(2.3rem, 10vw, 2.75rem); }
+  .page-hero .lead { font-size: 1.0625rem; }
+  .page-hero-img { display: block; aspect-ratio: 16 / 10; border-radius: var(--radius-sm); }
+
+  /* Menu: tighter legend and category heads */
+  .menu-legend { gap: var(--space-2) var(--space-4); font-size: 0.875rem; }
+  .menu-category { margin-bottom: var(--space-7); }
+
+  /* Reservation: one line per time slot, full-width buttons */
+  .hours-table { font-size: 0.9375rem; }
+  .hours-table th { padding-left: 0.5rem; }
+  .hours-table td { white-space: pre; text-align: right; padding-right: 0.5rem; }
+  .form-actions .btn { flex: 1 1 100%; }
+
+  /* Footer: two columns */
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: var(--space-6) var(--space-4); }
+  .footer-brand { grid-column: 1 / -1; }
+  .footer-bottom { flex-direction: column; }
 }
